@@ -1,0 +1,11 @@
+.vercel
+node_modules
+.next
+test-results
+test-results-*
+.tmp-*
+_tmp_*
+*.tsbuildinfo
+.env.local
+.codex
+tmp_sd_helper*.js

@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Comic+Neue:wght@300;400;700&family=Noto+Sans+SC:wght@400;500;700&display=swap");
+
+:root {
+  --color-primary: #4f46e5;
+  --color-secondary: #818cf8;
+  --color-cta: #f97316;
+  --color-bg: #eef2ff;
+  --color-text-primary: #1e1b4b;
+  --color-bg-soft: #eef2ff;
+  --color-accent: #f97316;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top right, #d7dcff, var(--color-bg-soft) 36%);
+  color: var(--color-text-primary);
+  font-family: "Noto Sans SC", "Comic Neue", "Segoe UI", sans-serif;
+}
